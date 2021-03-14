@@ -38,3 +38,12 @@ The data supported in the class has to be in JSON format, the following is an ex
 ```
 _type_ describes the command the server will do with the information you parse to it, so it is mandatory that field.
 
+### Initialize
+in the main file require the class and create a new object from the class. Example: 
+
+```javascript
+//in the index.js file for example
+const MQTT = require('../services/MQTT'); 
+
+const mqtt = new MQTT();
+```
