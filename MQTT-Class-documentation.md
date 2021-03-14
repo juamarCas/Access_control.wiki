@@ -17,6 +17,7 @@ module.exports = {
     execute(topic, obj) {
        //This will be executed as an event when the MQTT receive data
        //This class receive data in JSON format, obj is a JSON format passed from the MQTT class 
+       //obj contains all the information you sent
     }
 }
 ```
@@ -27,4 +28,13 @@ _execute_ is the method that is going to be triggered.</br>
 Create as many commands as you need.
 
 ### Sending data
-The data supported in the class has to be in JSON format
+The data supported in the class has to be in JSON format, the following is an example of a JSON format that can be sent: 
+```javascript
+{
+    "type": "access", //required!!! the other fields are optional
+    "card": "123456789", 
+    "room": "room_001"
+}
+```
+_type_ describes the command the server will do with the information you parse to it, so it is mandatory that field.
+
