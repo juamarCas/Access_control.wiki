@@ -10,7 +10,6 @@ This section describes how the MQTT class is used.
 3. Create a command in a .js file. Example: Access.js.
 4. Export a JSON with the following format: 
 ```javascript
-//Require the mqtt class here if needed
 module.exports = {
     type: "access", 
     description: "grant access", 
