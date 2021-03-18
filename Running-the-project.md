@@ -85,6 +85,7 @@ All the library dependencies of the firmware are:
 #define MQTT_PUBLIS_TOPIC "bld1/apt6/room1"
 #define MQTT_USER "device"
 #define MQTT_PASS "123123"
+#define ROOM_ID "room1_001"
 #define DEBUG 1
 #endif
 
@@ -116,6 +117,33 @@ Let's suppose you have a card with id 123456 and two rooms with id 'room1' and '
 ```SQL
 INSERT INTO `Room_cards`(room_in, card_id) VALUES('room1', '123456'); 
 INSERT INTO `Room_cards`(room_in, card_id) VALUES('room2', '123456'); 
+```
+
+To set an admin: 
+```SQL
+INSERT INTO Admin (admin_user, admin_pass) VALUES ('admin', 'admin'); 
+```
+To register a card: 
+```SQL
+INSERT INTO Cards (card_id, model) values ('123456', 'card'); 
+```
+
+To register a person: 
+```SQL
+INSERT INTO Persons (person_name, person_lastname, card_id, admin_id) VALUES ('Juan', 'Juliao', '123456', 1);
+```
+Note: The admin is the admin that is created in the last query and the card_id has to exist.
+
+To register a room: 
+```SQL
+INSERT INTO Rooms (room_id, room_name, room_location) VALUES ('room1_001', 'Room', 'Lobby'); 
+```
+Note: the room id is the id that set in the device (look when the ESP code was set up in section 3.2). 
+Note: The card id shown here is just an example.
+
+To link a card with a room: 
+```SQL
+
 ```
 
 ## 5. How the Software/Backend is made
