@@ -95,12 +95,17 @@ In this experiment, just modify MQTT_SERVER, _SSID, _PASS.
 The database used is MySQL, a relational database. See the Database design and SQL commands: [Database](https://github.com/juamarCas/Access_control/tree/main/DataBase)
 
 ### 4.1 Tables
--Cards, this table contain all the RFID cards registered (you have to look for the ID using the RFID module)
--Admin, the admin of all the system
--Persons, the people who have a card
--Rooms, the device (microcontroller that reads the card)
--Room_cards, which card is permitted to enter to which room
--Logs, a log system of all the people who pass to a room.
+-Cards, this table contain all the RFID cards registered (you have to look for the ID using the RFID module).</br>
+
+-Admin, the admin of all the system.</br>
+
+-Persons, the people who have a card.</br>
+
+-Rooms, the device (microcontroller that reads the card).</br>
+
+-Room_cards, which card is permitted to enter to which room.</br>
+
+-Logs, a log system of all the people who pass to a room.</br>
 
 You can see the table properties and queries here: 
 [SQL queries](https://github.com/juamarCas/Access_control/blob/main/DataBase/DB/db.sql)
