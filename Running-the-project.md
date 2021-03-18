@@ -112,7 +112,9 @@ The backend was made using NodeJS, it receives all the information via MQTT and 
 ```
 EMQX_AUTH__MYSQL__SERVER=db:3306
 EMQX_AUTH__MYSQL__PASSWORD=123
-EMQX_AUTH__MYSQL__USERNAME=root
+EMQX_AUTH__MYSQL__USERNAME=root 
+EMQX_AUTH__MYSQL__DATABASE=acl
+EMQX_AUTH__MYSQL__PASSWORD_HASH=plain
 ```
 
 2. Copy the content of _db.env.example_ and paste it in a new file called _db.env_ with the following information: 
