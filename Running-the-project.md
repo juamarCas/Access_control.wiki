@@ -143,7 +143,7 @@ Note: The card id shown here is just an example.
 
 To link a card with a room: 
 ```SQL
-
+INSERT INTO Rooms_cards (room_id, card_id) VALUES ('room1_001','123456');
 ```
 
 ## 5. How the Software/Backend is made
