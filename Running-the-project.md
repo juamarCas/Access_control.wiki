@@ -30,11 +30,20 @@ Download the project from here: [Access Control](https://github.com/juamarCas/Ac
 2. Card reader RC522 (RFID)
 3. Card compatible with the card reader (be sure to have the same working frequency)
 4. Jumpers
-5. Resistors
+5. 2 Resistors 220 Ohms
 6. LEDs
 
 #### 2.1.1. Connections
 
+| NodeMCU | RFID     |
+|---------|:--------:|
+|   D0    | Green LED|
+|   D1    | Red LED  |
+|   D3    | RST      |
+|   D4    | SDA      |
+|   D5    | SCK      |
+|   D6    | MISO     |
+|   D7    | MOSI     |
 ### 2.2. Software
 1. any Linux OS distribution (if you want to work with Docker)
 2. NodeJS
