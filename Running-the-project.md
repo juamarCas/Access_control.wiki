@@ -92,6 +92,8 @@ All the library dependencies of the firmware are:
 ```
 In this experiment, just modify MQTT_SERVER, _SSID, _PASS.
 
+3. The main file is main.cpp, upload the code after setting up the values of section '2' process
+
 ## 4. How the Database is done
 The database used is MySQL, a relational database. See the Database design and SQL commands: [Database](https://github.com/juamarCas/Access_control/tree/main/DataBase)
 
